@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "作业收交统计 · CollectCheck",
+    "description": "作业收交统计：按学号核对材料和作业收交情况，对比补交轮次并导出 Excel 缺交表。只生成催交草稿，不发送，本机处理。",
+    "detail": "README.zh.md"
+  }
+}
