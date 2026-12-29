@@ -1,3 +1,3 @@
 FROM node:24-slim
-RUN npm install -g --ignore-scripts collectcheck-mcp@0.1.2
+RUN npm install -g --ignore-scripts collectcheck-mcp@0.1.3
 CMD ["collectcheck-mcp", "mcp"]
