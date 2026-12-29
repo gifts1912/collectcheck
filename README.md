@@ -95,4 +95,14 @@ Use `npx -y collectcheck-mcp@0.1.2 mcp` for stdio. To register with one of Curso
 
 ![CollectCheck 中文示例](assets/demo-collectcheck-zh.gif)
 
+## DeepSeek Harness
+
+[谁没交作业？如何生成缺交名单？](https://www.zhiyuanv.com/deepseek-harness-collectcheck-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=collectcheck) · [教师办公](https://www.zhiyuanv.com/deepseek-harness-teaching-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=collectcheck)
+
+点击「体验示例」，比较应交、已交与缺交的数值。 应交 2 件、已交 1 件、缺交 1 件。每人交多份材料时，缺件数量可能多于缺交人数。
+
+[Who still has missing assignments?](https://www.zhiyuanv.com/en/deepseek-harness-collectcheck-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=collectcheck) · [Teacher workflows](https://www.zhiyuanv.com/en/deepseek-harness-teaching-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=collectcheck)
+
+Run the sample and compare expected, received and missing counts. Two items were expected, one arrived and one is missing. A student may owe several files.
+
 [More local tools by Zhiyuan Vision](https://www.zhiyuanv.com/software.html?utm_source=github_crosspromo)
