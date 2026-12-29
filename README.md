@@ -4,6 +4,16 @@ Assignment Submission Tracker — Match submitted files to a class roster. Compa
 
 [中文使用指南](packages/harness/README.zh.md) · [English guide](packages/harness/README.md) · [Zhiyuan Vision tools](https://www.zhiyuanv.com/software.html?lang=en)
 
+## Try it in DeepSeek Harness
+
+Select the roster and submissions folder. Check duplicate IDs and uncertain files, compare the next round, then export to Excel.
+
+[See the walkthrough](https://www.zhiyuanv.com/en/deepseek-harness-collectcheck-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=collectcheck)
+
+选取名单和提交目录，先检查重复学号和无法确定归属的文件。补交后对比两轮记录，再导出 Excel。
+
+[操作教程](https://www.zhiyuanv.com/deepseek-harness-collectcheck-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=collectcheck)
+
 ## Install
 
 ```bash
