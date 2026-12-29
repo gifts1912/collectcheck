@@ -1,0 +1,22 @@
+{
+  "name": "collectcheck-marketplace",
+  "owner": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "plugins": [
+    {
+      "name": "collectcheck",
+      "version": "0.1.1",
+      "description": "Assignment Submission Tracker — Match submitted files to a class roster. Compare rounds and export missing items to Excel. Local processing on your computer.",
+      "author": {
+        "name": "Zhiyuan Vision",
+        "email": "contact@zhiyuanv.com"
+      },
+      "homepage": "https://zhiyuanv.com/collectcheck.html",
+      "license": "SEE LICENSE IN LICENSE.md",
+      "repository": "https://github.com/gifts1912/collectcheck",
+      "source": "./packages/agent"
+    }
+  ]
+}
