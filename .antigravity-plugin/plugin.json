@@ -1,0 +1,42 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "collectcheck",
+  "displayName": "Assignment Submission Tracker · CollectCheck",
+  "version": "0.1.1",
+  "description": "Assignment Submission Tracker — Match submitted files to a class roster. Compare rounds and export missing items to Excel. Local processing on your computer.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use CollectCheck in the current workspace",
+    "Run CollectCheck on this project and open the interactive view"
+  ],
+  "author": {
+    "name": "Yunfan"
+  },
+  "homepage": "https://zhiyuanv.com/collectcheck.html",
+  "license": "UNLICENSED",
+  "keywords": [
+    "collectcheck",
+    "作业收交统计",
+    "收交统计",
+    "assignment submission tracker",
+    "assignment",
+    "submission",
+    "education",
+    "homework",
+    "checklist",
+    "roster",
+    "spreadsheet",
+    "teacher",
+    "student",
+    "inventory",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor"
+  ]
+}

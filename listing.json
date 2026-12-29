@@ -1,0 +1,80 @@
+{
+  "name": "collectcheck",
+  "displayName": "Assignment Submission Tracker · CollectCheck",
+  "displayNameShort": "Submission · CollectCheck",
+  "displayNameZh": "作业收交统计 · CollectCheck",
+  "displayNameMiniZh": "收交统计",
+  "description": "Assignment Submission Tracker — Match submitted files to a class roster. Compare rounds and export missing items to Excel. Local processing on your computer.",
+  "descriptionZh": "作业收交统计：按学号核对材料和作业收交情况，对比补交轮次并导出 Excel 缺交表。只生成催交草稿，不发送，本机处理。",
+  "capabilities": [
+    "Match submitted files to a class roster",
+    "Compare rounds and export missing items to Excel",
+    "Process files locally without uploading source data"
+  ],
+  "capabilitiesZh": [
+    "按学号核对材料和作业收交情况",
+    "对比补交轮次并导出 Excel 缺交表",
+    "只生成催交草稿，不发送，在本机处理"
+  ],
+  "keywords": [
+    "collectcheck",
+    "作业收交统计",
+    "收交统计",
+    "Assignment Submission Tracker",
+    "assignment",
+    "submission",
+    "education",
+    "homework",
+    "checklist",
+    "roster",
+    "spreadsheet",
+    "teacher",
+    "student",
+    "inventory",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor"
+  ],
+  "coreTerms": [
+    "收交统计",
+    "Assignment Submission Tracker",
+    "Submission",
+    "assignment"
+  ],
+  "githubTopics": [
+    "assignment",
+    "submission",
+    "education",
+    "homework",
+    "checklist",
+    "roster",
+    "spreadsheet",
+    "teacher",
+    "student",
+    "inventory",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor",
+    "collectcheck"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/collectcheck.html",
+  "repository": "https://github.com/gifts1912/collectcheck",
+  "category": "development"
+}

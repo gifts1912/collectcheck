@@ -1,8 +1,8 @@
 {
   "name": "dsh-collectcheck",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Assignment Submission Tracker — Match submitted files to a class roster. Compare rounds and export missing items to Excel. Local processing on your computer.",
-  "homepage": "https://github.com/gifts1912/collectcheck",
+  "homepage": "https://zhiyuanv.com/collectcheck.html",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/gifts1912/collectcheck.git",

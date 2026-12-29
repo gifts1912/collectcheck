@@ -28729,7 +28729,7 @@ import { join as join5 } from "node:path";
 // package.json
 var package_default = {
   name: "collectcheck",
-  version: "0.1.0",
+  version: "0.1.1",
   private: true,
   type: "module",
   description: "\u4F5C\u4E1A\u6536\u4EA4\u7EDF\u8BA1\uFF1A\u6309\u5B66\u53F7\u6838\u5BF9\u6750\u6599\u548C\u4F5C\u4E1A\u6536\u4EA4\u60C5\u51B5\uFF0C\u5BF9\u6BD4\u8865\u4EA4\u8F6E\u6B21\u5E76\u5BFC\u51FA Excel \u7F3A\u4EA4\u8868\u3002\u53EA\u751F\u6210\u50AC\u4EA4\u8349\u7A3F\uFF0C\u4E0D\u53D1\u9001\uFF0C\u672C\u673A\u5904\u7406\u3002",
