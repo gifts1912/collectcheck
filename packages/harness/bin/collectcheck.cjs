@@ -32761,7 +32761,21 @@ function createWork(w, o) {
   const store = new Store(o.home, JSON.stringify([root, o.scope ?? "standalone"]));
   const runtime = o.host;
   async function call(name, body, local = false, signal = new AbortController().signal) {
+    let pathField;
     try {
+      let workspacePath2 = function(value, directory = false) {
+        try {
+          return confined(root, value, directory);
+        } catch (err2) {
+          if (local && x2.success)
+            pathField = Object.keys(a.schema.shape).find((k) => {
+              const input2 = x2.data[k];
+              return input2 === value || Array.isArray(input2) && input2.includes(value) || k === "configRefs" && Array.isArray(input2) && input2.some((v) => x2.data.projectRef + "/" + v === value);
+            });
+          throw err2;
+        }
+      };
+      var workspacePath = workspacePath2;
       check2(Object.hasOwn(w.actions, name), "UNKNOWN_ACTION");
       const a = w.actions[name];
       check2(!a.local || local, "LOCAL_ONLY");
@@ -32771,15 +32785,16 @@ function createWork(w, o) {
       if (runtime?.validate)
         check2(await runtime.validate().catch(() => false), "OUT_OF_SCOPE");
       const x2 = a.schema.safeParse(body);
-      check2(x2.success);
+      if (!x2.success)
+        throw x2.error;
       const ctx = {
         root,
         store,
         local,
         signal,
         host: o.host,
-        read: (p) => (0, import_node_fs2.readFileSync)(confined(root, p)),
-        dir: (p) => confined(root, p, true),
+        read: (p) => (0, import_node_fs2.readFileSync)(workspacePath2(p)),
+        dir: (p) => workspacePath2(p, true),
         allow: async (key) => {
           if (o.account)
             check2(await o.account.allowed(key === void 0 ? void 0 : useKey(hash2(key))), "PRO_REQUIRED");
@@ -32796,7 +32811,7 @@ function createWork(w, o) {
     } catch (e) {
       const code = e instanceof Failure ? e.message : e instanceof SyntaxError || e instanceof external_exports.ZodError ? "INVALID_INPUT" : e?.code === "ENOENT" ? "NOT_FOUND" : "PROCESS_FAILED";
       const issue3 = local && e instanceof external_exports.ZodError ? e.issues[0] : void 0;
-      const detail = issue3 && {
+      const detail = pathField ? { field: pathField, reason: code } : issue3 && {
         field: issue3.path.filter((x2) => typeof x2 === "string").join("."),
         row: typeof issue3.path[0] === "number" ? issue3.path[0] + 1 : void 0,
         reason: issue3.code
@@ -35989,7 +36004,7 @@ var import_node_path6 = require("node:path");
 // package.json
 var package_default = {
   name: "collectcheck",
-  version: "0.1.1",
+  version: "0.1.2",
   private: true,
   type: "module",
   description: "\u4F5C\u4E1A\u6536\u4EA4\u7EDF\u8BA1\uFF1A\u6309\u5B66\u53F7\u6838\u5BF9\u6750\u6599\u548C\u4F5C\u4E1A\u6536\u4EA4\u60C5\u51B5\uFF0C\u5BF9\u6BD4\u8865\u4EA4\u8F6E\u6B21\u5E76\u5BFC\u51FA Excel \u7F3A\u4EA4\u8868\u3002\u53EA\u751F\u6210\u50AC\u4EA4\u8349\u7A3F\uFF0C\u4E0D\u53D1\u9001\uFF0C\u672C\u673A\u5904\u7406\u3002",
