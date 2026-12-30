@@ -186,3 +186,10 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 
 </details>
 <!-- related-plugins:end -->
+
+
+## Pro annual pass · Pro 年会员
+
+免费预览。显示应交、实交、缺交、待确认人数，预览 3 条缺交记录。重名或归属不清全部提示。Pro 可查看剩余名单、对比两轮补交、生成催交草稿或导出 Excel。 **¥19.9/年**，仅本插件有效，到期不自动续费。在插件面板开通或恢复，受限宿主只提供恢复入口。
+
+Preview three missing submissions free. Pro includes the full list, drafts and Excel. **CNY 19.9/year** for CollectCheck only. No automatic renewal. Open the plugin panel to purchase or restore access. Some hosts support restoration only.
