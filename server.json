@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/collectcheck",
   "title": "Assignment Submission Tracker · CollectCheck",
   "description": "Assignment Submission Tracker — Match submitted files to a class roster",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "websiteUrl": "https://zhiyuanv.com/collectcheck.html",
   "repository": {
     "url": "https://github.com/gifts1912/collectcheck",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "collectcheck-mcp",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "transport": {
         "type": "stdio"
       },
